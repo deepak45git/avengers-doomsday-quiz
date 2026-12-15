@@ -1,0 +1,9 @@
+
+{
+  "name": "avengers-doomsday-quiz",
+  "version": "1.0.0",
+  "main": "avengers_doomsday_lan_server.js",
+  "scripts": {
+    "start": "node avengers_doomsday_lan_server.js"
+  }
+}
